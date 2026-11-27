@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thrivia Press Kit</title>
+<meta name="description" content="Press kit for Thrivia, AI for travel organisers: news, data, founder bios, fact sheet and media contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@500;600;700&family=Instrument+Serif:ital@0;1&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: Thrivia's own press room, matching thrivia.io
+   IDEA the site's "wake up to bookings" promise: the night shift a small operator never staffs
+   PICTURE a 24-hour dial on a dark phone-like card, the 9 pm to 9 am arc in Thrivia's coral gradient
+   COLOUR white and warm blush ground, ink #0e1116, slate #4b5360, coral gradient #ec5a4c to #e0527a to #d66e1e
+   TYPE Instrument Serif display with an italic gradient word, Geist for headings and labels, Lato body
+   LAYOUT laptop: title and facts left, dial card right; phone: title, dial, facts, sections stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#0e1116,#f2f3f5);--mute:light-dark(#4b5360,#a3a9b4);--line:light-dark(#e6e8ec,#262b33);--panel:light-dark(#f6f7f9,#161a21);--blush:light-dark(#fff1ee,#1a1416);--coral:#ec5a4c;--grad:linear-gradient(100deg,#ec5a4c,#e0527a 35%,#d66e1e 70%,#ec5a4c);--accentInk:light-dark(#c2410c,#ff8f7a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Lato,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.hero{background:radial-gradient(ellipse at 85% 10%,light-dark(#ffe3dc,#2a1719),transparent 55%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:26px;font:600 22px Geist,system-ui,sans-serif;letter-spacing:-.01em}
+.brand svg{width:22px;height:26px;color:var(--ink)}
+.brand span{color:var(--mute);font-weight:500;font-size:16px;margin-left:6px}
+h1{font:400 clamp(44px,6vw,72px)/1 "Instrument Serif",Georgia,serif;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+h1 em{font-style:italic;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+.lede{font-size:18px;color:var(--mute);max-width:34em;margin:0 0 26px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.fact strong{display:block;font:700 clamp(24px,3vw,32px)/1.1 Geist,system-ui,sans-serif;letter-spacing:-.02em}
+.fact span{font-size:14px;color:var(--mute)}
+.dialcard{background:#0e1116;border-radius:32px;padding:18px 18px 20px;box-shadow:0 24px 60px -24px rgba(236,90,76,.45)}
+.fig{position:relative;min-height:360px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.figcap{font-size:14px;color:#c4c9d2;margin:6px 6px 0}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px)}
+nav a{flex:none;text-decoration:none;padding:14px 12px;font:600 15px Geist,system-ui,sans-serif;color:var(--mute)}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+h2{font:400 40px/1.05 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;margin:0 0 8px}
+h3{font-family:Geist,system-ui,sans-serif;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0 0 24px;max-width:46em}
+section+section{border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.release{max-height:420px;overflow:auto;white-space:pre-wrap;font-size:15px;line-height:1.65}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.row h3{margin:0;font-size:18px}
+button{font:600 15px Geist,system-ui,sans-serif;min-height:44px;padding:0 20px;border-radius:999px;border:0;background:#0e1116;color:#fff;cursor:pointer;box-shadow:0 6px 18px -6px rgba(236,90,76,.6)}
+:root[data-theme=dark] button{background:#f2f3f5;color:#0e1116}
+button:focus-visible,nav a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+button.ok{background:var(--coral);color:#fff}
+ul.data{margin:0;padding:0;list-style:none}
+ul.data li{padding:12px 0;border-bottom:1px solid var(--line)}
+ul.data li:last-child{border:0}
+ul.data b{color:var(--accentInk)}
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.person{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.person h3{margin:0 0 4px;font-size:20px}
+.ptop{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.ptop img{width:96px;height:96px;border-radius:50%;flex:none;box-shadow:0 0 0 3px var(--bg),0 0 0 5px #ec5a4c}
+.ptop .role{margin:0}
+.group{margin-top:24px}
+.group img{width:100%;max-width:420px;border-radius:20px;display:block}
+.req{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.req a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--ink);text-decoration:none;font:600 15px Geist,system-ui,sans-serif}
+@media(max-width:900px){.group{grid-template-columns:minmax(0,1fr)}}
+.role{color:var(--mute);font-size:15px;margin:0 0 8px}
+.person blockquote{margin:12px 0 0;padding-left:14px;border-left:3px solid var(--coral);font:italic 20px/1.3 "Instrument Serif",Georgia,serif}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{width:30%;font:600 15px Geist,system-ui,sans-serif;color:var(--mute)}
+.contact{background:#0e1116;color:#fff}
+.contact .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:end}
+.contact h2{color:#fff}
+.contact p{margin:4px 0;color:#c4c9d2}
+.contact .big{font:600 22px Geist,system-ui,sans-serif;color:#fff}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.trust span{font:500 13px Geist,system-ui,sans-serif;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 12px;color:var(--ink)}
+.asof{font-size:13px;color:var(--mute);margin:10px 0 0}
+.angles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.angle h3{margin:0 0 6px;font-size:17px}
+.angle p{margin:0 0 10px;font-size:15px}
+.angle small{color:var(--mute);font-size:13px}
+.scene{font:italic 24px/1.35 "Instrument Serif",Georgia,serif;margin:0 0 14px}
+.limits{border-left:3px solid var(--coral)}
+.promises{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin:0;padding:0;list-style:none}
+.promises li{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.promises b{display:block;font:600 16px Geist,system-ui,sans-serif;margin-bottom:4px}
+.stats{background:#0e1116;color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.stat .n{font:400 clamp(56px,7vw,88px)/.95 "Instrument Serif",Georgia,serif;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block;padding-right:.08em}
+.stat p{margin:8px 0 0;color:#c4c9d2;font-size:16px;max-width:22em}
+.people10{display:flex;gap:6px;margin-top:14px}
+.people10 svg{width:22px;height:34px}
+.chatwrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center;margin-bottom:28px}
+.phone{background:#0e1116;border-radius:36px;padding:16px;max-width:340px;width:100%;justify-self:center;box-shadow:0 24px 60px -24px rgba(236,90,76,.5)}
+.screen{background:linear-gradient(180deg,#2b2f3a,#3a3446);border-radius:24px;padding:18px 14px;min-height:0;display:flex;flex-direction:column;gap:10px;color:#fff}
+.clock{text-align:center;font:600 13px Geist,system-ui,sans-serif;color:#c4c9d2}
+.clock b{display:block;font:300 52px/1 Geist,system-ui,sans-serif;color:#fff;margin-top:4px}
+.msg{max-width:85%;padding:10px 12px;border-radius:16px;font-size:14px;line-height:1.4;opacity:0;transform:translateY(8px);animation:pop .5s ease forwards}
+.msg small{display:block;font-size:11px;opacity:.7;margin-top:3px}
+.in{background:#fff;color:#0e1116;align-self:flex-start;border-bottom-left-radius:4px}
+.out{background:var(--grad);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.m1{animation-delay:.4s}.m2{animation-delay:1.6s}.m3{animation-delay:2.8s}.m4{animation-delay:4s}
+@keyframes pop{to{opacity:1;transform:none}}
+.illus{font-size:12px;color:var(--mute);text-align:center;margin:8px 0 0}
+#data{background:var(--blush)}
+@media(max-width:900px){.chatwrap,.stats .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.msg{opacity:1;transform:none}}
+@media(max-width:900px){.hero .wrap,.two,.people{grid-template-columns:minmax(0,1fr)}.fig{min-height:320px}}
+@media(max-width:600px){h2{font-size:32px}th{width:38%}th,td{padding:10px 6px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <div class="brand"><svg viewBox="0 0 31 37" fill="currentColor" aria-hidden="true"><path d="M11.4916 9.67122C8.54676 12.0478 5.36461 10.0074 4.78315 9.23248L0.252968 11.4919C2.82228 14.358 8.83096 15.921 12.46 10.5476C13.1147 9.57839 12.46 8.88951 11.4916 9.67122Z"/><path d="M19.0765 28.6632V0L14.4285 2.73461V25.8951C15.8326 27.1229 17.1883 27.96 19.0765 28.6632Z"/><path d="M14.4431 28.6146C14.4431 30.7567 14.4898 32.811 16.1842 34.1943C19.6501 37.024 25.8678 36.733 29.0633 34.1943C30.9442 32.7 31 30.1829 31 28.6146C22.4804 35.3859 14.4431 28.6146 14.4431 28.6146Z"/></svg>thrivia<span>press kit</span></div>
+      <h1>AI that answers travel enquiries while operators <em>sleep</em>.</h1>
+      <p class="lede">Tour operators, trek leaders and retreat hosts use one Thrivia app for leads, bookings and payments, and travellers. Its AI agent answers their Instagram and WhatsApp 24/7 and closes the booking in the chat.</p>
+      <div class="facts">
+        <div class="fact"><strong>10,000+</strong><span>trip enquiries analysed, Sept and Oct 2026</span></div>
+        <div class="fact"><strong>24/7</strong><span>on the operator's own Instagram and WhatsApp</span></div>
+        <div class="fact"><strong>Seconds</strong><span>for the AI agent to reply, day or night</span></div>
+        <div class="fact"><strong>0%</strong><span>commission on payments operators collect over UPI</span></div>
+      </div>
+      <p class="asof">All figures as of 27 November 2026, from Thrivia's own records. How each was counted is below.</p>
+      <div class="trust" aria-label="Affiliations">
+        <span>Incubated at SINE, IIT Bombay</span><span>Incubated at FiiRE, Goa</span><span>MeitY grant, GENESIS EIR 3.0</span><span>DPIIT-recognised</span><span>Official Meta Tech Provider</span>
+      </div>
+    </div>
+    <div>
+      <div class="dialcard"><div class="fig" id="dialbox"><svg id="dial" role="img" aria-label="24-hour dial. 9 pm to 9 am is shaded: nearly a third of enquiries arrive in those hours."></svg></div>
+      <p class="figcap">Nearly a third of enquiries arrive between 9 pm and 9 am, when most small operators have nobody at the desk. More arrive between 11 pm and 1 am (the white mark) than between 7 and 9 am.</p></div>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Sections"><div class="wrap">
+  <a href="#angles">Story angles</a><a href="#news">Latest news</a><a href="#data">Data</a><a href="#founders">Founders</a><a href="#facts">Fact sheet</a><a href="#verify">Verify us</a><a href="#promises">Our commitments</a><a href="#about">About</a><a href="#contact">Contact</a>
+</div></nav>
+
+<main>
+<section class="band stats" aria-label="Key numbers"><div class="wrap">
+  <svg width="0" height="0" style="position:absolute"><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ec5a4c"/><stop offset="1" stop-color="#d66e1e"/></linearGradient></defs></svg>
+  <div class="stat"><span class="n">1 in 4</span><p>travellers waited more than an hour when a person on the operator's team replied first.</p></div>
+  <div class="stat"><span class="n">1 in 10</span><p>enquiries were for women-only group trips.</p><div class="people10" role="img" aria-label="One of ten figures highlighted"><svg viewBox="0 0 22 34"><circle cx="11" cy="7" r="6" fill="url(#pg)"/><path d="M2 34 V20 a9 9 0 0 1 18 0 V34Z" fill="url(#pg)"/></svg><svg viewBox="0 0 22 34"><circle cx="11" cy="7" r="6" fill="#3a404b"/><path d="M2 34 V20 a9 9 0 0 1 18 0 V34Z" fill="#3a404b"/></svg><svg viewBox="0 0 22 34"><circle cx="11" cy="7" r="6" fill="#3a404b"/><path d="M2 34 V20 a9 9 0 0 1 18 0 V34Z" fill="#3a404b"/></svg><svg viewBox="0 0 22 34"><circle cx="11" cy="7" r="6" fill="#3a404b"/><path d="M2 34 V20 a9 9 0 0 1 18 0 V34Z" fill="#3a404b"/></svg><svg viewBox="0 0 22 34"><circle cx="11" cy="7" r="6" fill="#3a404b"/><path d="M2 34 V20 a9 9 0 0 1 18 0 V34Z" fill="#3a404b"/></svg><svg viewBox="0 0 22 34"><circle cx="11" cy="7" r="6" fill="#3a404b"/><path d="M2 34 V20 a9 9 0 0 1 18 0 V34Z" fill="#3a404b"/></svg><svg viewBox="0 0 22 34"><circle cx="11" cy="7" r="6" fill="#3a404b"/><path d="M2 34 V20 a9 9 0 0 1 18 0 V34Z" fill="#3a404b"/></svg><svg viewBox="0 0 22 34"><circle cx="11" cy="7" r="6" fill="#3a404b"/><path d="M2 34 V20 a9 9 0 0 1 18 0 V34Z" fill="#3a404b"/></svg><svg viewBox="0 0 22 34"><circle cx="11" cy="7" r="6" fill="#3a404b"/><path d="M2 34 V20 a9 9 0 0 1 18 0 V34Z" fill="#3a404b"/></svg><svg viewBox="0 0 22 34"><circle cx="11" cy="7" r="6" fill="#3a404b"/><path d="M2 34 V20 a9 9 0 0 1 18 0 V34Z" fill="#3a404b"/></svg></div></div>
+  <div class="stat"><span class="n">~1,000</span><p>enquiries for Spiti, including winter departures. Pilgrimage circuits drew more than 1,000.</p></div>
+</div></section>
+<section class="band" id="angles"><div class="wrap">
+  <h2>Story angles</h2>
+  <div class="chatwrap"><div>
+  <p class="scene">At 11:40 on a weeknight, a traveller in Pune messages a trek company on Instagram: "Price for the December batch?" Two of the five-person team are on a trail with no signal. By morning the traveller has booked with whoever answered first.</p>
+  <p class="sub" style="margin-bottom:0">That scene is the story underneath every angle below. Pick the one that fits your readers; we can support each with data and an interview within 24 hours.</p>
+  </div>
+  <div><div class="phone" aria-label="Illustration of an AI reply to a late-night enquiry"><div class="screen">
+    <div class="clock">Tuesday<b>11:40</b></div>
+    <div class="msg in m1">Price for the December batch?<small>11:40 pm</small></div>
+    <div class="msg out m2">Hi! I'm the AI assistant for this trek company. The December batch has seats left. Want the itinerary and price?<small>11:40 pm</small></div>
+    <div class="msg in m3">Yes please. Women-only option?<small>11:41 pm</small></div>
+    <div class="msg out m4">Sharing both now. I can book your seat right here, or pass you to the team in the morning.<small>11:41 pm</small></div>
+  </div></div><p class="illus">Illustration, not a real customer chat.</p></div>
+  </div>
+  <div class="angles">
+    <div class="card angle"><h3>Consumer travel</h3><p>What travellers want this winter: women-only group trips, Spiti in winter, pilgrimage circuits. Plus what to check before paying a small operator a UPI advance.</p><small>Data, a founder interview</small></div>
+    <div class="card angle"><h3>Travel trade</h3><p>Small operators lose bookings in their inbox after hours. One in four travellers waited over an hour when a person replied first.</p><small>Release, founder Q&amp;A or a 700-word guest column</small></div>
+    <div class="card angle"><h3>Business and startups</h3><p>Sibling founders from IIT Bombay, Microsoft, Apollo.io and Walmart building software for the businesses that sell most of India's holiday packages.</p><small>Founder interview, product demo</small></div>
+    <div class="card angle"><h3>Goa</h3><p>A FiiRE-incubated startup with a MeitY grant, building for small tour and trek operators.</p><small>Founder interview</small></div>
+  </div>
+</div></section>
+
+<section class="band" id="news"><div class="wrap">
+  <h2>Latest news</h2>
+  <p class="sub">Free to use in full or cut to fit. November 2026.</p>
+  <div class="card">
+    <div class="row"><h3>IIT Bombay-incubated Thrivia brings an AI agent to India's small tour and trek operators</h3><button type="button" data-copy="releaseText" id="copyRelease">Copy release</button></div>
+    <div class="release" id="releaseText">Noida, November 2026: Thrivia, a travel-tech startup incubated at SINE, IIT Bombay, and supported by the Government of India through a MeitY grant, has built an AI agent that answers small tour, trek and retreat operators' Instagram and WhatsApp enquiries around the clock and takes the booking in the chat.
+
+Thrivia (https://www.thrivia.io) is AI for travel organisers. Tour operators, trek organisers and retreat hosts use one app to run leads, bookings and payments, and travellers. Its AI agent answers Instagram and WhatsApp messages 24/7 on the operator's own account, using the operator's real trips, dates and prices, and closes the booking in the chat. It tells the traveller it is an AI and hands the chat to a person when needed. It also reads the operator's sales, product and marketing data and recommends next steps.
+
+Reply time is where small operators lose bookings. Of the Instagram and WhatsApp enquiries Thrivia handled this autumn, nearly a third arrived between 9 pm and 9 am. When a person on the operator's team replied first, one traveller in four waited more than an hour. Thrivia's AI agent replies within seconds.
+
+"Most of India's holiday packages are sold by small businesses, and they still run on WhatsApp, Excel and paper," said Aman Agarwal, co-founder of Thrivia. "I've run trips myself, so I've lived this problem: the same questions in the DMs all day, and no way to see what is going wrong."
+
+"We want to give these businesses the operating system they've never had," said Astha Agarwal, co-founder of Thrivia.
+
+Thrivia was founded by siblings Aman and Astha Agarwal. Aman bootstrapped an in-person coding bootcamp to $0.5 million in annual revenue and worked as an AI engineer at Apollo.io and Walmart. Astha studied at IIT Bombay and worked at Microsoft. Thrivia is also incubated at FiiRE, Goa's travel-tech incubator, through which it received a grant from the Ministry of Electronics and Information Technology under GENESIS EIR 3.0. It is a DPIIT-recognised startup and an official Meta Tech Provider.
+
+Thrivia charges a monthly subscription based on booking volume and takes no commission on payments operators collect directly over UPI.
+
+Media contact: Aman Agarwal, aman@thrivia.io, +91 89513 64433</div>
+  </div>
+</div></section>
+
+<section class="band" id="data"><div class="wrap two">
+  <div>
+    <h2>Winter 2026 trip data</h2>
+    <p class="sub">What travellers asked small Indian operators for this season.</p>
+    <ul class="data">
+      <li><b>Women-only trips:</b> about 1 in 10 enquiries. Three of the 20 most-asked-about trips were women-only: Arunachal and Kaziranga, Wayanad, and Hampi.</li>
+      <li><b>Top trip:</b> Udaipur was the most-asked-about single trip. Spiti drew close to 1,000 enquiries, including for winter departures.</li>
+      <li><b>Pilgrimage:</b> the Jyotirlingas, Kedarnath, Dwarka-Somnath, Mathura-Vrindavan and Varanasi-Ayodhya circuits drew more than 1,000.</li>
+      <li><b>Timing:</b> nearly a third of enquiries arrive between 9 pm and 9 am, and nearly 30% on a weekend. When a person replied first, one traveller in four waited more than an hour.</li>
+    </ul>
+  </div>
+  <div class="card limits">
+    <h3 style="margin-top:0">How the numbers were counted, and what they don't show</h3>
+    <p>The numbers come from more than 10,000 trip enquiries that travellers sent to 24 operators on Thrivia between September and October 2026. The timing figures cover the Instagram and WhatsApp enquiries within that set. No operator or traveller is named.</p>
+    <p>These operators are mostly small companies that sell through Instagram, so the data shows what their travellers asked for rather than the whole market.</p>
+    <p><b>Full destination breakdown:</b> available to journalists on request from aman@thrivia.io, usually the same day.</p>
+  </div>
+</div></section>
+
+<section class="band" id="founders"><div class="wrap">
+  <h2>Founders</h2>
+  <p class="sub">Siblings Aman and Astha Agarwal. Both are available for interviews.</p>
+  <div class="people">
+    <div class="person">
+      <div>
+        <div class="ptop"><img src="aman.webp" alt="Aman Agarwal, co-founder of Thrivia" width="96" height="96"><div><h3>Aman Agarwal</h3>
+        <p class="role">Co-founder. Speaks on how small operators sell trips, and what travellers should check before paying a UPI advance.</p></div></div>
+        <p>Former AI engineer at Apollo.io and Walmart. Bootstrapped an in-person coding bootcamp to $0.5 million in annual revenue. Has run trips himself.</p>
+        <blockquote>"Most of India's holiday packages are sold by small businesses, and they still run on WhatsApp, Excel and paper."</blockquote>
+      </div>
+    </div>
+    <div class="person">
+      <div>
+        <div class="ptop"><img src="astha.webp" alt="Astha Agarwal, co-founder of Thrivia" width="96" height="96"><div><h3>Astha Agarwal</h3>
+        <p class="role">Co-founder. Speaks on the product and building the company.</p></div></div>
+        <p>Studied at IIT Bombay and worked at Microsoft. Turned down Rakuten to build Thrivia. Has run on-ground operations and led teams at college fests and clubs.</p>
+        <blockquote>"We want to give these businesses the operating system they've never had."</blockquote>
+      </div>
+    </div>
+  </div>
+  <div class="group card" id="images">
+    <div>
+      <h3 style="margin:0 0 6px;font-size:20px">Photos for your story</h3>
+      <p style="margin:0;color:var(--mute)">The photos on this page are free to use with coverage of Thrivia (credit: Thrivia). Need a higher-resolution file, a different shot, product screenshots or the logo? Just ask and we'll send them, usually within the hour.</p>
+      <div class="req">
+        <button type="button" id="copyReq">Copy image request</button>
+        <a class="btn" href="https://wa.me/918951364433?text=Hi%20Aman%2C%20I%27m%20writing%20about%20Thrivia%20and%20would%20like%20high-res%20photos.">Message on WhatsApp</a>
+      </div>
+      <p style="font-size:14px;color:var(--mute);margin:10px 0 0">Or email aman@thrivia.io, WhatsApp +91 89513 64433.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="facts"><div class="wrap">
+  <h2>Fact sheet</h2>
+  <p class="sub">Everything here matches the release.</p>
+  <div class="scroll"><table>
+    <tbody id="factRows"></tbody>
+  </table></div>
+</div></section>
+
+<section class="band" id="verify"><div class="wrap two">
+  <div>
+    <h2>Verify us</h2>
+    <p class="sub">Every claim on this page can be checked. Public links first, documents on request.</p>
+    <ul class="data">
+      <li><b>Company website:</b> <a href="https://www.thrivia.io">thrivia.io</a> and <a href="https://www.thrivia.io/about">thrivia.io/about</a></li>
+      <li><b>Incubator:</b> SINE, IIT Bombay, <a href="https://www.sineiitb.org">sineiitb.org</a></li>
+      <li><b>Published research:</b> <a href="https://www.thrivia.io/guides/what-event-ticketing-actually-costs-in-india">What event ticketing actually costs in India</a></li>
+      <li><b>On request:</b> DPIIT recognition certificate, MeitY GENESIS EIR 3.0 grant letter through FiiRE, Meta Tech Provider status, and the counting method for any figure</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">Questions about any figure?</h3>
+    <p>Ask us how it was counted and we'll show you. Email aman@thrivia.io or call +91 89513 64433.</p>
+    <p style="color:var(--mute);font-size:14px;margin-bottom:0">Page last updated 27 November 2026. Figures as of that date.</p>
+  </div>
+</div></section>
+
+<section class="band" id="about"><div class="wrap">
+  <div class="row"><h2 style="margin:0">About Thrivia</h2><button type="button" data-copy="aboutText" id="copyAbout">Copy text</button></div>
+  <p class="sub">Please use this description as written.</p>
+  <div class="card" id="aboutText">Thrivia (https://www.thrivia.io) is AI for travel organisers. Tour operators, trek leaders and retreat hosts use one Thrivia app to run leads, bookings and payments, and travellers, with an AI agent that answers their Instagram and WhatsApp 24/7 and closes bookings in the chat. Thrivia is incubated at SINE, IIT Bombay, and FiiRE, Goa, and supported by MeitY, Government of India. It is a DPIIT-recognised startup and an official Meta Tech Provider. More at https://www.thrivia.io/about</div>
+</div></section>
+<section class="band" id="promises"><div class="wrap">
+  <h2>Our commitments to journalists</h2>
+  <p class="sub">So you know exactly what you're getting from us.</p>
+  <ul class="promises">
+    <li><b>Every figure is sourced</b>We share how any number was counted. Figures we can't source yet, we leave out.</li>
+    <li><b>We say what the data can't</b>Our numbers come from operators on Thrivia, mostly small Instagram-first companies. They are not the whole market, and we won't present them as if they were.</li>
+    <li><b>Corrections, openly</b>If anything on this page is wrong, tell us. We'll fix it and note the change and the date here.</li>
+    <li><b>We never pay for coverage</b>No paid placements, no paid links. If coverage happens, it's because the story stood up.</li>
+    <li><b>Our AI says it's an AI</b>Thrivia's agent tells travellers it is an AI and hands the chat to a person when needed.</li>
+    <li><b>Quick replies</b>We aim to answer press emails within 2 working hours, with the data or an interview slot.</li>
+  </ul>
+</div></section>
+</main>
+
+<footer class="contact band" id="contact"><div class="wrap">
+  <div>
+    <h2>Media contact</h2>
+    <p class="big">Aman Agarwal, co-founder</p>
+    <p>aman@thrivia.io &nbsp;|&nbsp; +91 89513 64433</p>
+    <p>Astha Agarwal: astha@thrivia.io</p>
+  </div>
+  <p><a href="https://www.thrivia.io">thrivia.io</a></p>
+</div></footer>
+
+<script>
+{
+const facts=[
+ ["What it is","AI for travel organisers: one app for leads, bookings and payments, and travellers, with an AI agent on Instagram and WhatsApp"],
+ ["Based in","Noida"],
+ ["Founders","Aman Agarwal and Astha Agarwal (siblings)"],
+ ["Incubation","SINE, IIT Bombay; FiiRE, Goa's travel-tech incubator"],
+ ["Government support","MeitY grant under GENESIS EIR 3.0, through FiiRE"],
+ ["Recognition","DPIIT-recognised startup; official Meta Tech Provider"],
+ ["Who it's for","Small tour operators, trek leaders and retreat hosts who sell trips over Instagram and WhatsApp"],
+ ["AI disclosure","The agent tells travellers it is an AI and hands the chat to a person when needed"],
+ ["Pricing","Monthly subscription based on booking volume; no commission on payments operators collect over UPI"],
+ ["Website","thrivia.io"]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('factRows').innerHTML=facts.map(f=>`<tr><th scope="row">${esc(f[0])}</th><td>${esc(f[1])}</td></tr>`).join('');
+document.querySelectorAll('button[data-copy]').forEach(b=>{
+  const label=b.textContent;
+  b.addEventListener('click',()=>{
+    const t=document.getElementById(b.dataset.copy).innerText;
+    const done=()=>{b.textContent='Copied';b.classList.add('ok');setTimeout(()=>{b.textContent=label;b.classList.remove('ok')},1800)};
+    const fallback=()=>{const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.copy));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected: press Ctrl+C';setTimeout(()=>{b.textContent=label},2500)};
+    try{navigator.clipboard.writeText(t).then(done,fallback)}catch(e){fallback()}
+  });
+});
+
+const rq=document.getElementById('copyReq');
+rq.addEventListener('click',()=>{const t="Hi Aman, I'm writing about Thrivia for [publication]. Could you send high-resolution founder photos, product screenshots and the logo? Thanks.";const lab=rq.textContent;const ok=()=>{rq.textContent='Copied. Paste it into an email to aman@thrivia.io';rq.classList.add('ok');setTimeout(()=>{rq.textContent=lab;rq.classList.remove('ok')},2600)};try{navigator.clipboard.writeText(t).then(ok,()=>{rq.textContent='Email aman@thrivia.io'})}catch(e){rq.textContent='Email aman@thrivia.io'}});
+const s=document.getElementById('dial');
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+  const cx=W/2,cy=H/2,R=Math.min(W,H)/2-40,r=R*0.66;
+  const ang=h=>(h/24)*Math.PI*2-Math.PI/2;
+  const pt=(h,rad)=>[cx+rad*Math.cos(ang(h)),cy+rad*Math.sin(ang(h))];
+  const arc=(h1,h2,ro,ri)=>{let span=(h2-h1+24)%24;const big=span>12?1:0;const [x1,y1]=pt(h1,ro),[x2,y2]=pt(h2,ro),[x3,y3]=pt(h2,ri),[x4,y4]=pt(h1,ri);return `M${x1},${y1} A${ro},${ro} 0 ${big} 1 ${x2},${y2} L${x3},${y3} A${ri},${ri} 0 ${big} 0 ${x4},${y4}Z`};
+  let g='<defs><linearGradient id="cg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ec5a4c"/><stop offset=".5" stop-color="#e0527a"/><stop offset="1" stop-color="#d66e1e"/></linearGradient></defs>';
+  g+=`<path d="${arc(9,21,R,r)}" fill="#232831"/>`;
+  g+=`<path d="${arc(21,9,R,r)}" fill="url(#cg)"/>`;
+  g+=`<path d="${arc(23,1,R+10,R+2)}" fill="#ffffff"/>`;
+  
+  for(let h=0;h<24;h++){const [a,b]=pt(h,r-4),[c,d]=pt(h,r-(h%3?10:16));g+=`<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="#4b5360" stroke-width="${h%3?1:2}"/>`}
+  const small=W<420;
+  [[0,'12 am'],[6,'6 am'],[12,'12 pm'],[18,'6 pm']].forEach(([h,l])=>{const [x,y]=pt(h,R+24);g+=`<text x="${x}" y="${y}" fill="#c4c9d2" font-size="13" text-anchor="middle" dominant-baseline="middle">${l}</text>`});
+  g+=`<text x="${cx}" y="${cy-10}" fill="#ffffff" font-size="${small?24:30}" font-weight="700" font-family="Geist,system-ui,sans-serif" text-anchor="middle">~1 in 3</text>`;
+  g+=`<text x="${cx}" y="${cy+16}" fill="#c4c9d2" font-size="13" text-anchor="middle">of enquiries</text><text x="${cx}" y="${cy+34}" fill="#c4c9d2" font-size="13" text-anchor="middle">9 pm to 9 am</text>`;
+  s.innerHTML=g;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}
+</script>
+</body>
+</html>
